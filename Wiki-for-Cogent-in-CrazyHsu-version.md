@@ -1,0 +1,1 @@
+The wiki is the same as https://github.com/Magdoll/Cogent/wiki/Installing-Cogent/a02212f933d2b65309bba78b00ebb94ee2934bce, which is the Python2.7 version
